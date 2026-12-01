@@ -7,7 +7,8 @@ export interface Asset extends JsonLdIdNode {
   dataAddress?: DataAddress;
   dataplaneMetadata?: DataplaneMetadata;
   //here to add the support for parsing distribution object
-  //distribution?: Distribution[]; 
+  // likely to be different from the Catalog Distribution: https://github.com/europeana/dsp-connector-client/blob/10aef3ecea05f0f3a6caf20cb7645ab90feb4b5d/src/entities/catalog.ts#L49
+  //distribution?: AssetDistribution[]; 
 }
 
 export interface DataplaneMetadata extends JsonLdNode {
