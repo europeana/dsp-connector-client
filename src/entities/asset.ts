@@ -6,6 +6,8 @@ export interface Asset extends JsonLdIdNode {
   privateProperties?: AssetProperties;
   dataAddress?: DataAddress;
   dataplaneMetadata?: DataplaneMetadata;
+  //here to add the support for parsing distribution object
+  //distribution?: Distribution[]; 
 }
 
 export interface DataplaneMetadata extends JsonLdNode {
