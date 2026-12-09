@@ -1,19 +1,21 @@
 {
-  "name": "@think-it-labs/edc-connector-client",
-  "version": "0.12.0",
-  "description": "EDC Connector HTTP client",
+  "name": "@europeana/dsp-connector-client",
+  "version": "0.0.1",
+  "description": "DSP Connector HTTP client",
   "private": false,
-  "homepage": "https://github.com/Think-iT-Labs/edc-connector-client",
+  "homepage": "https://github.com/europeana/dsp-connector-client",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Think-iT-Labs/edc-connector-client"
+    "url": "https://github.com/europeana/dsp-connector-client"
   },
   "main": "dist/src/index.js",
   "typings": "dist/src/index.d.ts",
   "scripts": {
     "transpile": "tsc",
+    "prepare": "npm run transpile",
     "pretest": "node pretest/edc-openapi.js",
-    "test": "NODE_OPTIONS=--experimental-vm-modules jest --forceExit"
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --forceExit",
+    "test:unit": "NODE_OPTIONS=--experimental-vm-modules jest --testPathIgnorePatterns=tests/controllers --runInBand"
   },
   "engines": {
     "node": ">=24"
@@ -24,7 +26,7 @@
     "dataspace",
     "dataspace-connector"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "@think-it-labs/typed-error": "^0.3.0",
     "jsonld": "^9.0.0",

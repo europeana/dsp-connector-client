@@ -6,6 +6,15 @@ export interface Asset extends JsonLdIdNode {
   privateProperties?: AssetProperties;
   dataAddress?: DataAddress;
   dataplaneMetadata?: DataplaneMetadata;
+  distribution?: AssetDistribution | AssetDistribution[];
+}
+
+export interface AssetDistribution extends JsonLdNode {
+  "@id"?: string;
+  "@type"?: string;
+  properties?: AssetProperties;
+  dataAddress?: DataAddress;
+  [key: string]: unknown;
 }
 
 export interface DataplaneMetadata extends JsonLdNode {
@@ -21,6 +30,7 @@ export interface AssetInput {
   privateProperties?: AssetProperties;
   dataAddress?: DataAddress;
   dataplaneMetadata?: DataplaneMetadataInput;
+  distribution?: AssetDistribution[];
 }
 
 export interface DataplaneMetadataInput {
